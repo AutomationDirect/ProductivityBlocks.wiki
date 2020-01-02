@@ -1,6 +1,6 @@
 # P1 Program
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/tree/master/images/p1_programblock.png)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png?raw=true)
 
 -----
 ## Description
