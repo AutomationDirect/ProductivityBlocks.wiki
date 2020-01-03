@@ -1,6 +1,6 @@
 # Set Analog
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Set_Analog.PNG?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/set_analog.PNG?raw=true)
 
 -----
 ## Description
