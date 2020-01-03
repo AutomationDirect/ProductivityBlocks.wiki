@@ -1,6 +1,6 @@
 # Stop Watchdog
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/stop_watchdog.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Stop_Watchdog.PNG?raw=true)
 
 -----
 ## Description
