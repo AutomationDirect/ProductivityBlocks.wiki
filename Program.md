@@ -1,0 +1,11 @@
+# Program
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/programblock.png?raw=true)
+
+-----
+## Description
+Represents an Arduino sketch with 'setup' and 'loop' functions. Blocks placed under the 'setup' hook will complete their operations in the 'setup' phase of the Arduino program. Blocks placed under the 'loop' hook will run continuously during the 'loop' phase of the Arduino program.
+
+----
+## Notes
+* There may only be one 'Program', 'Loop' or 'P1 Program' block in the ProductivityBlocks canvas. If there is more than one of these blocks in a ProductivityBlocks program, the 'verify' and 'upload' will fail until the extra blocks are removed.
