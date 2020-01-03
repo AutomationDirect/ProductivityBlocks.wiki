@@ -1,6 +1,6 @@
 # Set PCU LED
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/set_cpu_led.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Set_CPU_LED.PNG?raw=true)
 
 -----
 ## Description
