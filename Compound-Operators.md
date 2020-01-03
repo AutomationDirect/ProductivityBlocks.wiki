@@ -1,8 +1,8 @@
 # Compound Operators
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/compound_operator.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/compound_operator.PNG?raw=true)
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/compound_operator_dropdown.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/compound_operator_dropdown.PNG?raw=true)
 
 ----
 ## Description
