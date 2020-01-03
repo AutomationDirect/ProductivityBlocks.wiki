@@ -1,6 +1,6 @@
 # constrain
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/constrain.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/constrain.PNG?raw=true)
 
 ----
 ## Description
