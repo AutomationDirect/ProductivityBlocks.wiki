@@ -1,6 +1,6 @@
 # cosine
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/cos.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/cos.PNG?raw=true)
 
 ----
 ## Description
