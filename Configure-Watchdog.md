@@ -1,6 +1,6 @@
 # Configure Watchdog
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/configure_watchdog.PNG?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Configure_Watchdog.PNG?raw=true)
 
 -----
 ## Description
