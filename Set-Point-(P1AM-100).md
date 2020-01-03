@@ -1,6 +1,6 @@
 # Set Point
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/set_point.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/set_point.PNG?raw=true)
 
 -----
 ## Description
