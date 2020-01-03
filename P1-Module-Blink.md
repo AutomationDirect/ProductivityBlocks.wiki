@@ -1,6 +1,6 @@
 # P1 Module Blink
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_module_blink.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/P1_Module_Blink.PNG?raw=true)
 
 ----
 ## Description
