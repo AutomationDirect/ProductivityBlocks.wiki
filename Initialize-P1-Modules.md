@@ -1,6 +1,6 @@
 # Initialize P1 Modules
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/initialize_p1_modules.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Initialize_P1_Modules.PNG?raw=true)
 
 -----
 ## Description
