@@ -1,6 +1,6 @@
 # tangent
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/tan.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/tan.PNG?raw=true)
 
 ----
 ## Description
