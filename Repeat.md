@@ -1,6 +1,6 @@
 # Repeat
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/repeat.PNG?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Repeat.PNG?raw=true)
 
 -----
 ## Description
