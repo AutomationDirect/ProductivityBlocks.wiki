@@ -1,6 +1,6 @@
 # sine
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/sin.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/sin.PNG?raw=true)
 
 ----
 ## Description
