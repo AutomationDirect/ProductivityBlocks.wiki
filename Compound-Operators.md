@@ -4,6 +4,7 @@
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/compound_operator_dropdown.PNG?raw=true)
 
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Variable_Compare.PNG?raw=true)
 ----
 ## Description
 Set a variable equal to the result of an operation involving itself and another number.
