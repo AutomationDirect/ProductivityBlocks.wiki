@@ -1,10 +1,10 @@
 # P1 Module Configuration
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/configure_p1-04AD.png?raw=true)![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/configure_p1-ad.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Configure_P1-04AD.PNG?raw=true)![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Configure_P1-AD.PNG?raw=true)
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/configure_p1-04THM.png?raw=true)![](images/configure_p1-04RTD.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Configure_P1-04THM.PNG?raw=true)![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Configure_P1-04RTD.PNG?raw=true)
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/configure_p1-04NTC.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Configure_P1-04NTC.PNG?raw=true)
 
 -----
 ## Description
