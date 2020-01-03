@@ -1,6 +1,6 @@
 # Roll Call
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/roll_call.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Roll_Call.PNG?raw=true)
 
 -----
 ## Description
