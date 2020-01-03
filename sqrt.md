@@ -1,6 +1,6 @@
 # sqrt
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/sqrt.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/sqrt.PNG?raw=true)
 
 ----
 ## Description
