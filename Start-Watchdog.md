@@ -1,6 +1,6 @@
 # Start Watchdog
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/start_watchdog.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Start_Watchdog.PNG?raw=true)
 
 -----
 ## Description
