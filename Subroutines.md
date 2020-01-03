@@ -1,8 +1,8 @@
 # Subroutines
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Subroutine_1.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Subroutine_1.PNG?raw=true)
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Subroutine_2.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Subroutine_2.PNG?raw=true)
 
 -----
 ## Description
