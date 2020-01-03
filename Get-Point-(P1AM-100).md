@@ -1,6 +1,6 @@
 # Get Point
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/get_point.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/get_point.PNG?raw=true)
 
 -----
 ## Description
