@@ -1,6 +1,6 @@
 # Repeat for Range
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/repeat_for_range.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Repeat_for_Range.PNG?raw=true)
 
 -----
 ## Description
