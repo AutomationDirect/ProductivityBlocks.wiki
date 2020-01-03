@@ -1,6 +1,6 @@
 # map
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/map.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/map.PNG?raw=true)
 
 ----
 ## Description
