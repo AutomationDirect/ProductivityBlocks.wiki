@@ -1,6 +1,6 @@
 # abs
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/tree/master/images/abs.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/abs.PNG?raw=true)
 
 ----
 ## Description
