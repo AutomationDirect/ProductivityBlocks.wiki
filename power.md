@@ -1,6 +1,6 @@
 # power
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/power.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/power.PNG?raw=true)
 
 ----
 ## Description
