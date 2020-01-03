@@ -10,4 +10,4 @@ Here you will find documentation for the various blocks found in the program. Ea
 
 * [P1AM-100 C++ Library](https://github.com/facts-engineering/P1AM)
 
-*[P1AM-100 Module Documentation](https://facts-engineering.github.io/modules/P1-04ADL-1/index.html)
+* [P1AM-100 Module Documentation](https://facts-engineering.github.io/modules/P1-04ADL-1/index.html)
