@@ -1,4 +1,4 @@
-# Millis
+# Micros
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Micros.PNG?raw=true)
 
