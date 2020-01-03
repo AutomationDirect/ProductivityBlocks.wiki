@@ -1,6 +1,6 @@
 # random
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/random.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/random.PNG?raw=true)
 
 ----
 ## Description
