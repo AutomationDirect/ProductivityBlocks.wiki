@@ -1,6 +1,6 @@
 # Repeat with Index
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/repeat_with_index.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Repeat_with_Index.PNG?raw=true)
 
 -----
 ## Description
