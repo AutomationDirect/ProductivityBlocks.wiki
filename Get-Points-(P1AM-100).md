@@ -2,7 +2,7 @@
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/get_points.PNG?raw=true)
 
------
+----
 ## Description
 Simultaneously retreive all input points from a P1 digital input module. The input points are all packed into the binary digits of an integer.
 
