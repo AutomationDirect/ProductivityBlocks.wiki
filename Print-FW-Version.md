@@ -1,6 +1,6 @@
 # Print FW Version
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/print_fw_version.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Print_FW_Version.PNG?raw=true)
 
 -----
 ## Description
