@@ -1,6 +1,6 @@
 # if/else
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/if_else.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/if_else.PNG?raw=true)
 
 -----
 ## Description
