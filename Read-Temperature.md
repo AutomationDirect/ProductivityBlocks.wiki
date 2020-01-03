@@ -1,6 +1,6 @@
 # Read Temperature
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/read_temperature.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Read_Temperature.PNG?raw=true)
 
 -----
 ## Description
