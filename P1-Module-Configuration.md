@@ -16,4 +16,4 @@ P1 analog input modules must be configured before being used to read/write analo
 
 ----
 ## Reference
-For information on the P1 analog module settings, please see the P1AM documentation [here](https://github.com/facts-engineering/P1AM/wiki). Each module has its own documentation for its configuration.
+For information on the P1 analog module settings, please see the P1AM documentation [here](https://facts-engineering.github.io/modules/P1-04ADL-1/index.html). Each module has its own documentation for its configuration.
