@@ -1,6 +1,6 @@
 # Print Modules
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/print_modules.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Print_Modules.PNG?raw=true)
 
 -----
 ## Description
