@@ -1,6 +1,6 @@
 # Read Status
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/read_status.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Read_Status.PNG?raw=true)
 
 -----
 ## Description
