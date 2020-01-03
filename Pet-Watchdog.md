@@ -1,6 +1,6 @@
 # Pet Watchdog
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/pet_watchdog.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Pet_Watchdog.PNG?raw=true)
 
 -----
 ## Description
