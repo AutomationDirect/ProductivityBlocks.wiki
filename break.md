@@ -1,6 +1,6 @@
 # break
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/break.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/break.PNG?raw=true)
 
 -----
 ## Description
