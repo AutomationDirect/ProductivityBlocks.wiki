@@ -20,4 +20,4 @@ The 'C++ Declarations' block provides a way to place code blocks above the 'setu
 
 ----
 ## Notes
-* C++ Code Blocks are intended for users who can program with C++ code. Users without programming experience are encouraged to learn basic C++ programming before using.
+* C++ Code Blocks are intended for users who can program with C++ code. Users without programming experience are encouraged to learn basic C++ programming before using them.
