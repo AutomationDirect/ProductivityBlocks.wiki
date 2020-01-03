@@ -1,6 +1,6 @@
 # Get Analog
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/get_analog.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/get_analog.PNG?raw=true)
 
 -----
 ## Description
