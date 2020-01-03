@@ -1,6 +1,6 @@
 # Do While
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/do_while.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Do_While.PNG?raw=true)
 
 -----
 ## Description
