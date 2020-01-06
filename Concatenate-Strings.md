@@ -13,4 +13,4 @@ Returns a new string that contains both input strings 'glued' together.
 ----
 ## Notes
 * Any combination of string constants/string variables may be used.
-* Use as little as possible to increase performance.
+* Use sparingly to increase performance.
