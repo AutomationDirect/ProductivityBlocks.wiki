@@ -8,4 +8,4 @@ Represents an Arduino sketch with a 'loop' function. Blocks placed under the 'lo
 
 ----
 ## Notes
-* There may only be one 'Program', 'Loop' or 'P1 Program' block in the ProductivityBlocks canvas. If there is more than one of these blocks in a ProductivityBlocks program, the 'verify' and 'upload' will fail until the extra blocks are removed.
+* There may only be one [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program), [Loop](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Loop) or [P1 Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-Program) block in the ProductivityBlocks canvas. If there is more than one of these blocks in a ProductivityBlocks program, the 'verify' and 'upload' will fail until the extra blocks are removed.
