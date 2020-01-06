@@ -12,7 +12,7 @@ Configure the channels of a P1 analog input module.
 
 ----
 ## Usage
-P1 analog input modules must be configured before being used to read/write analog values. Depending on the module being configured, different module configuration blocks are used to manage the analog channel settings.
+P1 analog input modules must be configured before being used to read/write analog values. Depending on the module being configured, different module configuration blocks are used to manage the analog channel settings. The parameters to the right of each configuration block are each to be filled with a single byte of data that corresponds to the desired setting. To choose the appropriate parameter values, please navigate to the page for your P1 Module in the P1AM Module documentation found [here](https://facts-engineering.github.io/modules/P1-04ADL-1/index.html).
 
 ----
 ## Reference
