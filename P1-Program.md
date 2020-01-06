@@ -4,7 +4,7 @@
 
 -----
 ## Description
-Represents an Arduino sketch with 'setup' and 'loop' functions that also uses the P1AM library. Blocks placed under the 'setup' hook will complete their operations in the 'setup' phase of the Arduino program. Blocks placed under the 'loop' hook will run continuously during the 'loop' phase of the Arduino program. This block generates an Arduino program that will attempt to discover P1 Modules during the 'setup' phase.
+Represents an Arduino sketch with [setup](https://www.arduino.cc/reference/en/language/structure/sketch/setup/) and [loop](https://www.arduino.cc/reference/en/language/structure/sketch/loop/) functions that also uses the P1AM library. Blocks placed under the 'setup' hook will complete their operations in the 'setup' phase of the Arduino program. Blocks placed under the 'loop' hook will run continuously during the 'loop' phase of the Arduino program. This block generates an Arduino program that will attempt to discover P1 Modules during the 'setup' phase.
 
 ----
 ## Notes
