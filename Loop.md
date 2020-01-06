@@ -4,7 +4,7 @@
 
 -----
 ## Description
-Represents an Arduino sketch with a 'loop' function. Blocks placed under the 'loop' hook will run continuously during the 'loop' phase of the Arduino program.
+Represents an Arduino sketch with a [loop](https://www.arduino.cc/reference/en/language/structure/sketch/loop/) function. Blocks placed under the 'loop' hook will run continuously during the 'loop' phase of the Arduino program.
 
 ----
 ## Notes
