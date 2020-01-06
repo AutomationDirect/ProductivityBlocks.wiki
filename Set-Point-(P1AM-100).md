@@ -13,4 +13,4 @@ Use the 'Slot' to select which P1 digital output module to set. The 'Point' is t
 ----
 ## Notes
 * This block will only work with P1 digital output modules.
-* Module initialization must be completed before using this block. See the 'P1 Program' and 'Initialize P1 Modules' blocks.
+* Module initialization must be completed before using this block. See the [P1 Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-Program) and [Initialize P1 Modules](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Initialize-P1-Modules) blocks.
