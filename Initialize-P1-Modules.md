@@ -8,7 +8,7 @@ Run P1 Module initialization.
 
 ----
 ## Usage
-Use this block only when creating a program without the 'P1 Program' block. This block initializes P1 modules, then prints which modules were initialized to the Serial Monitor.
+Use this block only when creating a program without the [P1 Program block](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-Program). This block initializes P1 modules, then prints which modules were initialized to the Serial Monitor.
 
 ----
 ## Notes
