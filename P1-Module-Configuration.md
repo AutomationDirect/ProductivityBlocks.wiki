@@ -18,4 +18,4 @@ The parameters to the right of each configuration block are each to be filled wi
 
 ----
 ## Reference
-For information on the P1 analog module settings, please see the P1AM documentation [here](https://facts-engineering.github.io/modules/P1-04AD/P1-04AD.html). Each module has its own documentation for its configuration.
+For information on the P1 analog module settings, please see the P1AM documentation [here](https://facts-engineering.github.io/modules/P1-04AD/P1-04AD.html). Each module has its own documentation for its configuration data.
