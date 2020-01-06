@@ -2,7 +2,7 @@
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Math_Operation.PNG?raw=true)
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Math_Operation_dropdown.png?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Math_Operation_dropdown.PNG?raw=true)
 
 ----
 ## Description
