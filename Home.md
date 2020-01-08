@@ -83,6 +83,10 @@ Each type has a variable block to go with it. Variables can have a user-defined 
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/setinteger.png)
 
+## Usage Notes:
+* When selecting the 'verify' or 'upload' buttons, ProductivityBlocks will write text to the active tab in the [Arduino IDE](https://www.arduino.cc/en/Software/Main). See the section for "Tabs" in the [Arduino Environment Tutorial](https://www.arduino.cc/en/Guide/Environment) for more information.
+* When using multiple instances of the Arduino IDE (having multiple windows open), please note that each window may have a separate instance of ProductivityBlocks running with it. When using multiple instances of the Arduino IDE, take note of this when you open ProductivityBlocks for each so that you can keep track of this pairing.
+
 **Useful Links:**
 
 * [Arduino](https://www.arduino.cc)
