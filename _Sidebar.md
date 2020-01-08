@@ -1,4 +1,4 @@
-Block Categories
+## Block Categories
 * [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program-Tab)
 * [Control](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Control-Tab)
 * [Operators](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Operators-Tab)
