@@ -4,7 +4,7 @@
 
 ----
 ## Description
-Simultaneously retreive all input points from a P1 digital input module. The input points are all packed into the binary digits of an integer.
+Simultaneously retrieve all input points from a P1 digital input module. The input points are all packed into the binary digits of an integer.
 
 ----
 ## Usage
