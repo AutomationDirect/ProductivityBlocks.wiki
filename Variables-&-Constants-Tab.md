@@ -3,17 +3,18 @@
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/variablesandconstants.png)
 ## Data Types 
 In ProductivityBlocks, there are six types:
-* Integer
-* Long
-* Double
-* Boolean
-* Character
-* String
+* [**Integer**](https://www.arduino.cc/reference/en/language/variables/data-types/int/)
+* [**Long**](https://www.arduino.cc/reference/en/language/variables/data-types/long/)
+* [**Double**](https://www.arduino.cc/reference/en/language/variables/data-types/double/)
+* [**Boolean**](https://www.arduino.cc/reference/en/language/variables/data-types/bool/)
+* [**Character**](https://www.arduino.cc/reference/en/language/variables/data-types/char/)
+* [**String**](https://www.arduino.cc/reference/en/language/variables/data-types/stringobject/)
 
-For each type, there is a variable block and a constant block. A variable block represents a variable in the program, and can have a name provided by the user. Constants are unnamed values.
+For each type, there is a variable block and a constant block. A variable block represents a variable in the program, and can have an editable name. Constants are unnamed values, but the value is editable.
 
 Each type also has a shape associated with it. Variable and constant blocks may be used wherever there is a socket matching their shape:
 
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/variable_shape_example.PNG)
 
 Variables are created automatically whenever a variable block with a new name is connected to the program.
 Variables that are not set will have a default value (given below). To set the value of a variable, use one of the 'Set Variable' blocks:
@@ -24,9 +25,12 @@ Variables that are not set will have a default value (given below). To set the v
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Set_Character_Variable.PNG)
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Set_String_Variable.PNG)
 
-The Integer, Long and Double types are numeric types and all have the same shape:
+## Default Values
+Variables that are not set in the program will have default values:
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Integer.PNG)
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Large_Integer.PNG)
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Pi.PNG)
-
+* **Integer**: `0`
+* **Long**: `0UL`
+* **Double**: `0.0`
+* **Boolean**: `false`
+* **Character**: `' '`
+* **String**: `""`
