@@ -2,6 +2,87 @@ Welcome to the ProductivityBlocks Wiki!
 
 Here you will find documentation for the various blocks found in the program. Each block has a page with a description and a summary of the block's usage. Use the navigation pane on the right to find the information you need.
 
+# Getting Started
+
+ProductivityBlocks is a graphical block programming tool that writes c++ code to the Arduino editor. 
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/startscreen.png)
+
+Each block represents a piece of a program that will run on Arduino CPUs.
+To create a program, use the tabs on the left side of the application to select a block category: 
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/selecttab.png)
+
+Then click and drag the desired block into the main canvas: 
+
+![](images/placeblock.png)
+
+Blocks snap into place when dragged close enough to a connector with the right shape.
+
+Once a block program has been created, click the 'Verify' button to check the generated c++ code:
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/verify.png)
+
+When the program is ready, use the 'Upload' button to push the program to a connected Arduino board.
+
+# Basic Block Programming
+
+Each block represents a piece of a full program. There a few special blocks that represent the basis of the program:
+
+**Loop**
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/loopblock.png)
+
+**Program**
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/programblock.png)
+
+**P1 Program**
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
+
+Block programs may only have one of these blocks in the main canvas, otherwise the program will not be able to 'verify' or 'upload'. After placing one of these blocks on the main canvas, the rest of the program can be created by snapping new blocks onto its connectors. 
+
+## Basic Block Types
+
+There are four different kinds of blocks:
+
+-**Program**: Contains the c++ program to be loaded onto an Arduino board (as described above).
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/programblock.png)
+
+-**Command**: A process to be done in the program.
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/digitalwrite_1.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/monitorprintscreen.png)
+
+-**Function**: A process that returns a value to be used in the program.
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/digitalread_1.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/analogread_1.png)
+
+-**Data**: Variables and constants.
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/integerconstant.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/booleanconstant.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/characterconstant.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/stringvariable.png)
+
+## Data Types
+
+There are 5 different basic data types in ProductivityBlocks:
+
+-**Integer**
+
+-**Long Integer**
+
+-**Boolean**
+
+-**Character**
+
+-**String** 
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/variablesandconstants.png)
+
+Each type has a variable block to go with it. Variables can have a user-defined name and can be set using the ‘set variable’ blocks:
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/setinteger.png)
+
 **Useful Links:**
 
 * [Arduino](https://www.arduino.cc)
