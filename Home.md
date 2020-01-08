@@ -27,7 +27,7 @@ When the program is ready, use the 'Upload' button to push the program to a conn
 
 # Block Programming Basics
 
-Each block represents a piece of a full program. There a few special blocks that represent the basis of the program:
+There are a few special blocks called [Program Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program-Tab) that represent an entire program:
 
 **Loop**
 
@@ -41,7 +41,9 @@ Each block represents a piece of a full program. There a few special blocks that
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
-Block programs may only have one of these blocks in the main canvas, otherwise the program will not be able to 'verify' or 'upload'. After placing one of these blocks on the main canvas, the rest of the program can be created by snapping new blocks onto its connectors. 
+Other blocks must be attached to one of these blocks in order to be a part of the full program. Blocks that are not attached to them will not generate any text for the program.
+
+Note that block programs must only have one of these special blocks in the main canvas, otherwise the program will not be able to 'verify' or 'upload'. After placing one of these blocks on the main canvas, the rest of the program can be created by snapping new blocks onto its connectors. 
 
 ## Basic Block Types
 
