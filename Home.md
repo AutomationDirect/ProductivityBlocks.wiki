@@ -16,7 +16,7 @@ To create a program, use the tabs on the left side of the application to select 
 Then click and drag the desired block into the main canvas: 
 
 ![](images/placeblock.png)
-
+## Making a Program
 Blocks snap into place when dragged close enough to a connector with the right shape.
 
 Once a block program has been created, click the 'Verify' button to check the generated c++ code:
