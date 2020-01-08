@@ -4,7 +4,7 @@
 
 -----
 ## Description
-Retreive the state of an input point on a P1 digital input module.
+Retrieve the state of an input point on a P1 digital input module.
 
 ----
 ## Usage
