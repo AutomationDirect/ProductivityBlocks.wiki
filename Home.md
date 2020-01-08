@@ -1,6 +1,6 @@
 Welcome to the ProductivityBlocks Wiki!
 
-Here you will find documentation for the various blocks found in the program. Each block has a page with a description and a summary of the block's usage.
+Here you will find documentation for the various blocks found in the program. Each block has a page with a description and a summary of the block's usage. Use the navigation pane on the right to find the information you need.
 
 **Useful Links:**
 
