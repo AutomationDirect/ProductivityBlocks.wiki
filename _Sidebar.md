@@ -11,6 +11,8 @@
 * [C++](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Code%20Blocks)
 * [P1 Setup](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-Setup-Tab)
 * [P1AM CPU](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1AM-CPU-Tab)
+* [P1 Module Config](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-Module-Config-Tab)
+* [P1 I/O](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-IO-Tab)
 * [P1 HSC](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Tab)
 * [P1 PWM](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-PWM-Tab)
 * [Comments](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Comments-Tab)
