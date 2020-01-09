@@ -74,7 +74,7 @@ There are four different kinds of blocks:
 There are 5 different basic data types in ProductivityBlocks. Each type has a variable block and a constant block to go with it. For more information on variables and constants, see the [Variables & Constants](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Variables-&-Constants-Tab) page.
 
 ## Usage Notes:
-* When selecting the 'verify' or 'upload' buttons, ProductivityBlocks will write text to the active tab in the [Arduino IDE](https://www.arduino.cc/en/Software/Main). See the section for "Tabs" in the [Arduino Environment Tutorial](https://www.arduino.cc/en/Guide/Environment) for more information.
+* When selecting the 'verify' or 'upload' buttons, ProductivityBlocks will write text to the active tab in the [Arduino IDE](https://www.arduino.cc/en/Software/Main).
 * When using multiple instances of the Arduino IDE (having multiple windows open), please note that each window may have a separate instance of ProductivityBlocks running with it. When using multiple instances of the Arduino IDE, take note of this when you open ProductivityBlocks for each so that you can keep track of this pairing.
 
 **Useful Links:**
