@@ -21,6 +21,7 @@ Then click and drag the desired block into the main canvas:
 
 Blocks snap into place when dragged close enough to a connector with the right shape.
 
+## Loading a Program
 Once a block program has been created, click the 'Verify' button to check the generated c++ code:
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/verify.png)
