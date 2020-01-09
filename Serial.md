@@ -12,4 +12,4 @@ Use 'port' to select which port to check. The boolean value indicates if the por
 
 ----
 ## Reference
-* For information, please see [ifserial](https://www.arduino.cc/reference/en/language/functions/communication/serial/ifserial/).
+* For information, please see [if (Serial)](https://www.arduino.cc/reference/en/language/functions/communication/serial/ifserial/).
