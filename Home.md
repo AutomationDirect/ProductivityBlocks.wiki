@@ -1,7 +1,8 @@
-Welcome to the ProductivityBlocks Wiki!
+### Welcome to the ProductivityBlocks Wiki!
 
 Here you will find documentation for the ProductivityBlocks tool, and for the blocks found in the program. Each block has a page with a description and a summary of the block's usage. Use the navigation pane on the right to find the information you need. Below is a quick introduction to the software.
 
+----
 # Getting Started
 
 ProductivityBlocks is a graphical block programming tool that writes c++ code to the Arduino editor. 
