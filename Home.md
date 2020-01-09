@@ -43,9 +43,9 @@ There are a few special blocks called [Program Blocks](https://github.com/Automa
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
-Other blocks must be attached to one of these blocks in order to be a part of the full program. Blocks that are not attached to them will not generate any text.
+After placing one of these blocks on the main canvas, the rest of the program can be created by snapping other blocks onto its connectors. Blocks that are not attached to them will not generate any text.
 
-Note that block programs must only have one of these special blocks in the main canvas, otherwise it will not be able to 'verify' or 'upload'. After placing one of these blocks on the main canvas, the rest of the program can be created by snapping other blocks onto its connectors. 
+Note that block programs must only have one of these special blocks in the main canvas, otherwise it will not be able to 'verify' or 'upload'. 
 
 ## Block Types
 
