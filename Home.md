@@ -71,21 +71,7 @@ There are four different kinds of blocks:
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/variablesandconstants.png)
 
-There are 5 different basic data types in ProductivityBlocks:
-
-* **Integer**
-
-* **Long Integer**
-
-* **Boolean**
-
-* **Character**
-
-* **String** 
-
-Each type has a variable block to go with it. Variables can have a user-defined name and can be set using the ‘set variable’ blocks:
-
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/setinteger.png)
+There are 5 different basic data types in ProductivityBlocks. Each type has a variable block and a constant block to go with it. For more information on variables and constants, see the [Variables & Constants](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Variables-&-Constants-Tab) page.
 
 ## Usage Notes:
 * When selecting the 'verify' or 'upload' buttons, ProductivityBlocks will write text to the active tab in the [Arduino IDE](https://www.arduino.cc/en/Software/Main). See the section for "Tabs" in the [Arduino Environment Tutorial](https://www.arduino.cc/en/Guide/Environment) for more information.
