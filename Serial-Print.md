@@ -12,4 +12,4 @@ Depending on the desired data type, select the appropriate 'Print' block. The to
 
 ----
 ## Reference
-* For information regarding settings for a serial port, visit the [Arduino Reference](https://www.arduino.cc/reference/en/language/functions/communication/serial/print/).
+* For information regarding settings for a serial port, please see [Serial.print](https://www.arduino.cc/reference/en/language/functions/communication/serial/print/).
