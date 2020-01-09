@@ -17,7 +17,7 @@ To create a program, use the tabs on the left side of the application to select 
 
 Then click and drag the desired block into the main canvas: 
 
-![](images/placeblock.png)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/placeblock.png)
 
 Blocks snap into place when dragged close enough to a connector with the right shape.
 
