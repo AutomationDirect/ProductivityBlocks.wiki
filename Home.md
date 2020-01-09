@@ -85,4 +85,4 @@ There are 5 different basic data types in ProductivityBlocks. Each type has a va
 
 * [P1AM-100 C++ Library](https://github.com/facts-engineering/P1AM)
 
-* [P1AM-100 Module Documentation](https://facts-engineering.github.io/modules/P1-04ADL-1/index.html)
+* [P1AM-100 Module Documentation](https://facts-engineering.github.io/)
