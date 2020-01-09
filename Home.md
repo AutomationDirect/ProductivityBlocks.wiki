@@ -29,7 +29,6 @@ Once a block program has been created, click the 'Verify' button to check the ge
 When the program is ready, use the 'Upload' button to push the program to a connected Arduino board.
 
 # Block Programming Basics
-
 There are a few special blocks called [Program Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program-Tab) that represent an entire program:
 
 **Loop**
@@ -44,9 +43,9 @@ There are a few special blocks called [Program Blocks](https://github.com/Automa
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
-Other blocks must be attached to one of these blocks in order to be a part of the full program. Blocks that are not attached to them will not generate any text for the program.
+Other blocks must be attached to one of these blocks in order to be a part of the full program. Blocks that are not attached to them will not generate any text.
 
-Note that block programs must only have one of these special blocks in the main canvas, otherwise the program will not be able to 'verify' or 'upload'. After placing one of these blocks on the main canvas, the rest of the program can be created by snapping new blocks onto its connectors. 
+Note that block programs must only have one of these special blocks in the main canvas, otherwise it will not be able to 'verify' or 'upload'. After placing one of these blocks on the main canvas, the rest of the program can be created by snapping other blocks onto its connectors. 
 
 ## Basic Block Types
 
