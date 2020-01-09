@@ -9,6 +9,8 @@ ProductivityBlocks is a graphical block programming tool that writes c++ code to
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/startscreen.png)
 
 Each block represents a piece of a program that will run on Arduino CPUs.
+
+## Making a Program
 To create a program, use the tabs on the left side of the application to select a block category: 
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/selecttab.png)
@@ -16,7 +18,7 @@ To create a program, use the tabs on the left side of the application to select 
 Then click and drag the desired block into the main canvas: 
 
 ![](images/placeblock.png)
-## Making a Program
+
 Blocks snap into place when dragged close enough to a connector with the right shape.
 
 Once a block program has been created, click the 'Verify' button to check the generated c++ code:
