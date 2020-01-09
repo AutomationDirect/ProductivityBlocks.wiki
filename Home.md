@@ -69,19 +69,19 @@ There are four different kinds of blocks:
 
 ## Data Types
 
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/variablesandconstants.png)
+
 There are 5 different basic data types in ProductivityBlocks:
 
--**Integer**
+* **Integer**
 
--**Long Integer**
+* **Long Integer**
 
--**Boolean**
+* **Boolean**
 
--**Character**
+* **Character**
 
--**String** 
-
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/variablesandconstants.png)
+* **String** 
 
 Each type has a variable block to go with it. Variables can have a user-defined name and can be set using the ‘set variable’ blocks:
 
