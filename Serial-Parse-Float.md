@@ -16,4 +16,4 @@ Use the value of 'port' to select the port to read from. The block will return t
 
 ----
 ## Reference
-* For information, please see [Serial.parseFloat](https://www.arduino.cc/reference/en/language/functions/communication/serial/parsefloat/).
+* For more information, please see [Serial.parseFloat](https://www.arduino.cc/reference/en/language/functions/communication/serial/parsefloat/).
