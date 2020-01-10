@@ -8,7 +8,7 @@ Get the next valid floating point number in a serial buffer.
 
 ----
 ## Usage
-Use the value of 'port' to select the port to read from. The block will return the first valid floating point number from a serial input buffer (unless it times out). The 'lookahead' specifies how to parse while the 'ignore' is a character to ignore in the parsing. For information on the 'lookahead' values, see the link below.
+Use the value of 'port' to select the port to read from. The block will return the first valid floating point number from a serial input buffer (unless it times out). The 'lookahead' specifies how to parse while the 'ignore' is a character to ignore in the parsing. For information on the 'lookahead' values, see [Serial.parseFloat](https://www.arduino.cc/reference/en/language/functions/communication/serial/parsefloat/).
 
 ----
 ## Notes
