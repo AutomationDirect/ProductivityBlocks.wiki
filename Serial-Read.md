@@ -1,15 +1,15 @@
-# Serial Read
+# Serial Available for Write
 
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Serial_Read.PNG?raw=true)
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Serial_Available_for_Write.PNG?raw=true)
 
 -----
 ## Description
-Read from a serial port.
+Get the number of bytes (characters) available for writing in the serial buffer.
 
 ----
 ## Usage
-Use the value of 'port' to select the port to read from. The block will return the first byte of incoming serial data if that data is available.
+Use the value of 'port' to select the port to read from. The block will return the number of bytes (characters) available for writing in the serial buffer, and it will not block any write operations.
 
 ----
 ## Reference
-* For information regarding settings for a serial port, please see [Serial.read](https://www.arduino.cc/reference/en/language/functions/communication/serial/read/).
+* For information regarding settings for a serial port, please see [Serial.availableForWrite](https://www.arduino.cc/reference/en/language/functions/communication/serial/availableforwrite/).
