@@ -43,5 +43,5 @@ Used to read the input status bits (bitmapped in order) of a ['P1_HSC_Module'](h
 
 ----
 ## Reference
-* For the precise bit-mapping, see both functions titled 'readInputs' in the [P1AM-100 Library](https://github.com/facts-engineering/P1AM/blob/master/src/P1_HSC.cpp). 
+* For the precise bit-mapping, see both functions titled 'readInputs' in the [P1AM-100 Library](https://github.com/facts-engineering/P1AM/blob/master/src/P1_HSC.cpp).
 
