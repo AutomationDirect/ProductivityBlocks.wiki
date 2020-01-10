@@ -12,4 +12,4 @@ Use this block only when creating a program without the [P1 Program block](https
 
 ----
 ## Notes
-* If there are no P1 modules preset, or if the modules do not have power delivered to them, this block will loop continuously printing an error message to the Serial Monitor. Do not use this block if you are not using P1 Modules. 
+* If there are no P1 modules preset, or if the modules do not have power delivered to them, this block will loop continuously printing an error message to the Serial Monitor. Do not use this block if you are not using P1 modules. 
