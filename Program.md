@@ -9,3 +9,4 @@ Represents an Arduino sketch with [setup](https://www.arduino.cc/reference/en/la
 ----
 ## Notes
 * There may only be one [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program), [Loop](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Loop) or [P1 Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-Program) block in the ProductivityBlocks canvas. If there is more than one of these blocks in a ProductivityBlocks program, the 'verify' and 'upload' will fail until the extra blocks are removed.
+* To use P1 modules with this 'Program' block, the modules must be initialized with the [Initialize P1 Modules](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Initialize-P1-Modules) block before the modules may be used.
