@@ -34,3 +34,8 @@ Variables that are not set in the program will have default values:
 * **Boolean**: `false`
 * **Character**: `' '`
 * **String**: `""`
+
+----
+## Notes
+* Variable blocks have a darker color than constant blocks.
+* 
