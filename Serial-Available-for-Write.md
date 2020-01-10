@@ -8,8 +8,8 @@ Get the number of bytes (characters) available for writing in the serial buffer.
 
 ----
 ## Usage
-Use the value of 'port' to select the port to read from. The block will return the number of bytes (characters) available for writing in the serial buffer, and it will not block any write operations.
+Use the value of 'port' to select the port to check. The block will return the number of bytes (characters) available for writing in the serial buffer, and it will not block any write operations.
 
 ----
 ## Reference
-* For information, please see [Serial.availableForWrite](https://www.arduino.cc/reference/en/language/functions/communication/serial/availableforwrite/).
+* For more information, please see [Serial.availableForWrite](https://www.arduino.cc/reference/en/language/functions/communication/serial/availableforwrite/).
