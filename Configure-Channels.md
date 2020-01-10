@@ -6,7 +6,7 @@
 
 -----
 ## Description
-Configure the channels of a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) object variable.
+Configure the channels of a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) object variable. This block applies the current channel configuration to a connected [P1-02HSC module](https://www.automationdirect.com/adc/shopping/catalog/programmable_controllers/productivity_series_controllers/productivity1000_(stackable_micro_plc)/specialty_modules/p1-02hsc).
 
 ----
 ## Usage
@@ -14,4 +14,5 @@ Used to initialize the channels of a physical [P1-02HSC module](https://www.auto
 
 ----
 ## Notes
+* This block must be used to give a physical P1-02HSC module its configuration before running it.
 * If the channels of a 'P1_HSC_Module' variable have already been configured using [Get Channel](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Get-Channel), then the first 'Configure Channels' may be used.
