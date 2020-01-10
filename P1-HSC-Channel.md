@@ -8,7 +8,7 @@ Create a new 'P1_HSC_Channel' object at a given slot.
 
 ----
 ## Usage
-Used to create and initialize a 'P1_HSC_Channel' object using 'slot' to indicate the slot number. The value of 'Channel' will be a new named variable containing a 'P1_HSC_Channel' object. Use 'channel' to specify which channel of the module being created. Use the rest of the arguments to specify the configuration of the channel.
+Used to create and initialize a ['P1_HSC_Channel'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Channel) object using 'slot' to indicate the slot number. The value of 'Channel' will be a new named variable containing a ['P1_HSC_Channel'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Channel) object. Use 'channel' to specify which channel of the module being created. Use the rest of the arguments to specify the configuration of the channel.
 
 ----
 ## Notes
