@@ -15,4 +15,4 @@ Used to respond when serial data is available. Place blocks designated to handle
 
 ----
 ## Reference
-* For information, please see [serialEvent](https://www.arduino.cc/reference/en/language/functions/communication/serial/serialevent/).
+* For more information, please see [serialEvent](https://www.arduino.cc/reference/en/language/functions/communication/serial/serialevent/).
