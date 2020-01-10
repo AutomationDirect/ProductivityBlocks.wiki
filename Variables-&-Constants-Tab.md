@@ -38,4 +38,3 @@ Variables that are not set in the program will have default values:
 ----
 ## Notes
 * Variable blocks have a darker color than constant blocks.
-* 
