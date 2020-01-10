@@ -6,11 +6,11 @@
 
 -----
 ## Description
-Read the 8-bit state of all inputs on a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) variable or read the 4-bit status of the four inputs of a ['P1_HSC_Channel'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Channel) variable.
+Read the 8-bit state of all inputs on a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) variable or read the 4-bit state of the four inputs of a ['P1_HSC_Channel'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Channel) variable.
 
 ----
 ## Usage
-Used to read the input status bits (bitmapped in order) of a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) variable. These blocks return an integer whose first 8 bits contain the status of the inputs. The value of 'HSC' specifies which module to read, and the value of 'Channel' specifies which channel.
+Used to read all input state bits (bitmapped in order) of a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) variable. These blocks return an integer whose bits contain the state of the module's inputs. The value of 'HSC' specifies which module to read, and the value of 'Channel' specifies which channel.
 
 **Bit mappings:**
 
@@ -39,7 +39,7 @@ Used to read the input status bits (bitmapped in order) of a ['P1_HSC_Module'](h
 ----
 ## Notes
 * These blocks may be used independently.
-* The second block only reads the status of one 'Channel' while the first reads the status of both channels.
+* The second block only reads the state bits of one 'Channel' while the first reads the state bits of both channels.
 
 ----
 ## Reference
