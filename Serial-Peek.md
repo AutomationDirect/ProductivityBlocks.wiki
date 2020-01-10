@@ -12,4 +12,4 @@ Use the value of 'port' to select the port to peek. The block will return the fi
 
 ----
 ## Reference
-* For information, please see [Serial.peek](https://www.arduino.cc/reference/en/language/functions/communication/serial/peek/).
+* For more information, please see [Serial.peek](https://www.arduino.cc/reference/en/language/functions/communication/serial/peek/).
