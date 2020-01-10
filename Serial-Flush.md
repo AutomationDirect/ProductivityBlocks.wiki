@@ -12,4 +12,4 @@ Use this block to force your program to wait until data transmission finishes on
 
 ----
 ## Reference
-* For information regarding settings for a serial port, please see [Serial.flush](https://www.arduino.cc/reference/en/language/functions/communication/serial/flush/).
+* For information, please see [Serial.flush](https://www.arduino.cc/reference/en/language/functions/communication/serial/flush/).
