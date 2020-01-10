@@ -12,4 +12,4 @@ Use 'port' to select which serial port to disable/reset.
 
 ----
 ## Reference
-* For information,, please see [Serial.end](https://www.arduino.cc/reference/en/language/functions/communication/serial/end/).
+* For information, please see [Serial.end](https://www.arduino.cc/reference/en/language/functions/communication/serial/end/).
