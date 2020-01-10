@@ -6,7 +6,7 @@
 
 -----
 ## Description
-Read the 8-bit status of all inputs on a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) variable or read the 4-bit status of the four inputs of a ['P1_HSC_Channel'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Channel) variable.
+Read the 8-bit state of all inputs on a ['P1_HSC_Module'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module) variable or read the 4-bit status of the four inputs of a ['P1_HSC_Channel'](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Channel) variable.
 
 ----
 ## Usage
@@ -18,23 +18,23 @@ Used to read the input status bits (bitmapped in order) of a ['P1_HSC_Module'](h
 
 | bit   | value    |
 |-------|----------|
-| bit 1 | status1A |
-| bit 2 | status1B | 
-| bit 3 | status1Z |
-| bit 4 | statusIN |
-| bit 5 | status2A |
-| bit 6 | status2B |
-| bit 7 | status2Z |
-| bit 8 | status4IN |
+| bit 1 | 1A |
+| bit 2 | 1B | 
+| bit 3 | 1Z |
+| bit 4 | 3IN |
+| bit 5 | 2A |
+| bit 6 | 2B |
+| bit 7 | 2Z |
+| bit 8 | 4IN |
 
 **Read inputs (Channel):**
 
 | bit | channel 1 | channel 2 |
 |------------|-----------|-----------|  
-| bit 1 | status1A | status2A |
-| bit 2 | status1B | status2B |
-| bit 3 | status1Z | status2Z |
-| bit 4 | status3IN | status4IN |
+| bit 1 | 1A | 2A |
+| bit 2 | 1B | 2B |
+| bit 3 | 1Z | 2Z |
+| bit 4 | 3IN | 4IN |
 
 ----
 ## Notes
