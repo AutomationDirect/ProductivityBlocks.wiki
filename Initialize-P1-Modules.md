@@ -4,7 +4,7 @@
 
 -----
 ## Description
-Run P1 Module initialization. 
+Run P1 module initialization. 
 
 ----
 ## Usage
