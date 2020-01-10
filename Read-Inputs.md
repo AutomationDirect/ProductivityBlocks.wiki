@@ -43,5 +43,5 @@ Used to read all input state bits (bitmapped in order) of a ['P1_HSC_Module'](ht
 
 ----
 ## Reference
-* For information regarding the inputs of an HSC module, please visit the [AutomationDirect webstore](https://www.automationdirect.com/adc/shopping/catalog/programmable_controllers/productivity_series_controllers/productivity1000_(stackable_micro_plc)/specialty_modules/p1-02hsc).
+* For information regarding the inputs of a P1-02HSC module, please visit the [AutomationDirect webstore](https://www.automationdirect.com/adc/shopping/catalog/programmable_controllers/productivity_series_controllers/productivity1000_(stackable_micro_plc)/specialty_modules/p1-02hsc).
 
