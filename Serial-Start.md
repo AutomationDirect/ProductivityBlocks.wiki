@@ -12,4 +12,4 @@ Used to begin communicating through a selected serial port. Use the 'baud' input
 
 ----
 ## Reference
-* For information, please see [Serial.begin](https://www.arduino.cc/reference/en/language/functions/communication/serial/begin/).
+* For more information, please see [Serial.begin](https://www.arduino.cc/reference/en/language/functions/communication/serial/begin/).
