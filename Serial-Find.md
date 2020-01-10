@@ -12,4 +12,4 @@ Use the value of 'port' to select the port to read from. The value of 'target' i
 
 ----
 ## Reference
-* For more information, please see [Serial.find](https://www.arduino.cc/reference/en/language/functions/communication/serial/find/).
+* For more more information, please see [Serial.find](https://www.arduino.cc/reference/en/language/functions/communication/serial/find/).
