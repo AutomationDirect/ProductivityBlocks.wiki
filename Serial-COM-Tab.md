@@ -1,1 +1,17 @@
 # Serial COM Tab
+
+* [Start](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Start)
+* [Print](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Print)
+* [Serial](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial)
+* [End](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-End)
+* [Flush](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Flush)
+* [Read](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Read)
+* [Read String](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Read-String)
+* [Peek](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Peek)
+* [Available](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Available)
+* [Available for Write](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Available-for-Write)
+* [Find](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Find)
+* [Parse Int](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Parse-Int)
+* [Parse Float](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Parse-Float)
+* [Set Timeout](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Set-Timeout)
+* [Serial Event](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Serial-Event)
