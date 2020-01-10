@@ -12,4 +12,4 @@ Use the value of 'port' to select the port to read from. The block will return a
 
 ----
 ## Reference
-* For information, please see [Serial.readString](https://www.arduino.cc/reference/en/language/functions/communication/serial/readstring/).
+* For more information, please see [Serial.readString](https://www.arduino.cc/reference/en/language/functions/communication/serial/readstring/).
