@@ -10,7 +10,7 @@ In ProductivityBlocks, there are six types:
 * [**Character**](https://www.arduino.cc/reference/en/language/variables/data-types/char/)
 * [**String**](https://www.arduino.cc/reference/en/language/variables/data-types/stringobject/)
 
-For each type, there is a variable block and a constant block. A variable block represents a variable in the program, and can have an editable name. Constants are unnamed values, but the value is editable.
+For each type, there is a variable block (above left) and a constant block (above right). A variable block represents a variable in the program, and can have an editable name. Constants are unnamed values, but the value is editable.
 
 Each type also has a shape associated with it. Variable and constant blocks may be used wherever there is a socket matching their shape:
 
