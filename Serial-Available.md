@@ -12,4 +12,4 @@ Use the value of 'port' to select the port to check. The block will return the n
 
 ----
 ## Reference
-* For information regarding settings for a serial port, please see [Serial.available](https://www.arduino.cc/reference/en/language/functions/communication/serial/available/).
+* For information, please see [Serial.available](https://www.arduino.cc/reference/en/language/functions/communication/serial/available/).
