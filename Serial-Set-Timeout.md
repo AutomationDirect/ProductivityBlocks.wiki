@@ -12,4 +12,4 @@ Use the value of 'port' to select the port to configure. The 'time (msec)' input
 
 ----
 ## Reference
-* For information, please see [Serial.setTimeout](https://www.arduino.cc/reference/en/language/functions/communication/serial/settimeout/).
+* For more information, please see [Serial.setTimeout](https://www.arduino.cc/reference/en/language/functions/communication/serial/settimeout/).
