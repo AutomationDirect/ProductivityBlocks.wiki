@@ -12,4 +12,4 @@ Use the value of 'port' to select the port to read from. The block will return t
 
 ----
 ## Reference
-* For information regarding settings for a serial port, please see [Serial.read](https://www.arduino.cc/reference/en/language/functions/communication/serial/read/).
+* For information, please see [Serial.read](https://www.arduino.cc/reference/en/language/functions/communication/serial/read/).
