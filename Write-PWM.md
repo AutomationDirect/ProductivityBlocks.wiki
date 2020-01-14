@@ -12,4 +12,4 @@ Used to set both the frequency value and duty cycle of a P1-PWM module at the de
 
 ----
 ## Notes
-* In cases, it may be necessary to [configure](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Configure-P1-PWM) the P1-PWM module before setting the frequency/duty cycle.
+* Be sure to [configure](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Configure-P1-PWM) the P1-PWM module before setting the frequency/duty cycle.
