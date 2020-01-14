@@ -2,7 +2,7 @@
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/variablesandconstants.png)
 ## Data Types 
-In ProductivityBlocks, there are six types:
+In ProductivityBlocks, there are six types: 
 * [**Integer**](https://www.arduino.cc/reference/en/language/variables/data-types/int/)
 * [**Long**](https://www.arduino.cc/reference/en/language/variables/data-types/long/)
 * [**Double**](https://www.arduino.cc/reference/en/language/variables/data-types/double/)
