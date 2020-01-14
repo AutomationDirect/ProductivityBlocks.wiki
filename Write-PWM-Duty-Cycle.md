@@ -12,4 +12,4 @@ Used to set the duty cycle of a P1-PWM module at the desired slot. The set value
 
 ----
 ## Notes
-* In cases, it may be necessary to [configure](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Configure-P1-PWM) the P1-PWM module before setting the duty cycle.
+* Be sure to [configure](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Configure-P1-PWM) the P1-PWM module before setting the duty cycle.
