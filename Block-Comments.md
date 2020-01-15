@@ -19,3 +19,8 @@ To hide the comment window, select the '?' icon on the commented block. This wil
 ## Resizing/Moving a Comment Window
 
 To move a comment window, click and drag the upper left hand corner. To resize the comment window, click and drag the lower right hand corner. 
+
+
+## Notes
+* Block comments are distinct from [Comment Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Comment).
+* Block comments are saved/loaded along with a block program. 
