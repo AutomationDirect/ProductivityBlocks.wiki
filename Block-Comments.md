@@ -18,7 +18,7 @@ To hide the comment window, select the '?' icon on the commented block. This wil
 
 ## Resizing/Moving a Comment Window
 
-To move a comment window, click and drag the border of the window. To resize the comment window, click and drag the lower right hand corner. 
+To move a comment window, click and drag the border of the window. To resize a comment window, click and drag the lower right hand corner. 
 
 
 ## Notes
