@@ -6,7 +6,7 @@
 
 ## Adding Comments to Blocks
 
-Block comments provide a way to document a block program with text. To add a comment to a block, simply right-click the block and select 'Comment'.
+Block comments provide a way to document a block program with text. To add a comment to a block, simply right-click the block and select 'Add Comment'.
 
 ## Deleting Comments from Blocks
 
@@ -18,7 +18,7 @@ To hide the comment window, select the '?' icon on the commented block. This wil
 
 ## Resizing/Moving a Comment Window
 
-To move a comment window, click and drag the upper left hand corner. To resize the comment window, click and drag the lower right hand corner. 
+To move a comment window, click and drag the border of the window. To resize the comment window, click and drag the lower right hand corner. 
 
 
 ## Notes
