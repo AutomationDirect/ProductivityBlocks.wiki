@@ -16,3 +16,5 @@
 * [P1 HSC](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Tab)
 * [P1 PWM](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-PWM-Tab)
 * [Comments](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Comments-Tab)
+## Tutorials
+* [Cloning Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Cloning-Blocks)
