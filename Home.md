@@ -21,7 +21,7 @@ Then click and drag the desired block into the main canvas:
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/placeblock.png)
 
 Blocks snap into place when dragged close enough to a connector with the right shape.
-
+To remove a block from your program, drag it over the tabs on the left of the screen and release.
 ## Loading a Program
 Once a block program has been created, click the 'Verify' button to check the generated c++ code:
 
