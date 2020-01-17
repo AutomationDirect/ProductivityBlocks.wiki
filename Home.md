@@ -52,19 +52,22 @@ Note that block programs must only have one of these special blocks in the main 
 
 There are four different kinds of blocks:
 
-* **Program**: Contains the c++ program to be loaded onto an Arduino board (as described above).
+**Program Block**: Contains the c++ program to be loaded onto an Arduino board (as described above).
 
  ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/programblock.png)
 
-* **Command**: A process to be done in the program.
+**CAUTION:** 
+If you are not using P1 modules, the [P1 Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1%20Program) block (above left) will not run. Use the [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block (above right) if you are not using P1 modules.
+
+**Command Block**: A process to be done in the program.
 
  ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/digitalwrite_1.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/monitorprintscreen.png)
 
-* **Function**: A process that returns a value to be used in the program.
+**Function Block**: A process that returns a value to be used in the program.
 
  ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/digitalread_1.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/analogread_1.png)
 
-* **Data**: Variables and constants.
+**Data Block**: Variables and constants.
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/integerconstant.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/booleanconstant.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/characterconstant.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/stringvariable.png)
 
