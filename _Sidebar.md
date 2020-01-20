@@ -19,3 +19,4 @@
 ## Tutorials
 * [Cloning Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Cloning-Blocks)
 * [Block Comments](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Block-Comments)
+* [Tooltips](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Tooltips)
