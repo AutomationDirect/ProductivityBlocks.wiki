@@ -24,6 +24,7 @@ Then click and drag the desired block into the main canvas:
 
 Blocks snap into place when dragged close enough to a connector with the right shape.
 To remove a block from your program, drag it over the tabs on the left of the screen and release.
+
 ----
 
 # Loading a Program
