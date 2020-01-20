@@ -19,5 +19,6 @@
 ## Tutorials
 * [Getting Started](https://github.com/AutomationDirect/ProductivityBlocks/wiki/home)
 * [Cloning Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Cloning-Blocks)
+* [Deleting Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Deleting-Blocks)
 * [Block Comments](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Block-Comments)
 * [Tooltips](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Tooltips)
