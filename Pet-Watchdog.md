@@ -13,3 +13,4 @@
 ----
 ## Notes
 * The watchdog is an advanced feature and is not recommended for new users.
+* In order to use this block, your [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block must have 'Use P1 Modules' set to 'true'.
