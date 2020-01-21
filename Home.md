@@ -18,11 +18,10 @@ To create a program, use the tabs on the left side of the application to select 
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/selecttab.png)
 
-Then click and drag the desired block into the main canvas: 
+Then click and drag the desired block into the main canvas. Blocks snap into place when dragged close enough to a connector with the right shape.
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/placeblock.png)
 
-Blocks snap into place when dragged close enough to a connector with the right shape.
 To [delete a block](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Deleting-Blocks) from the main canvas, drag it over the tabs on the left of the screen and release.
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Delete_Block.PNG)
