@@ -1,4 +1,4 @@
 # Program Tab
 
-* [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/p1-Program)
+* [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-Program)
 * [Subroutines](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Subroutines)
