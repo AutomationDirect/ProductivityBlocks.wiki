@@ -17,5 +17,9 @@ P1 analog input modules may be configured to the desired settings before using t
 The parameters to the right of each configuration block are each to be filled with a single byte of data that corresponds to the desired setting. To choose the appropriate parameter values, please navigate to the page for your P1 Module in the P1AM Module documentation found [here](https://facts-engineering.github.io), then use the table labeled "Module Configuration Data".
 
 ----
+## Notes
+* In order to use these blocks, your [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block must have 'Use P1 Modules' set to 'true'.
+
+----
 ## Reference
 For information on the P1 analog module settings, please see the P1AM documentation [here](https://facts-engineering.github.io). Each module has its own documentation for its configuration data.
