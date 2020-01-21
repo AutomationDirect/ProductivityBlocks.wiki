@@ -5,7 +5,7 @@ Here you will find documentation for the ProductivityBlocks tool, and for the bl
 ----
 # Getting Started
 
-ProductivityBlocks is a graphical block programming tool that writes c++ code to the Arduino editor. 
+ProductivityBlocks is a graphical block programming tool that writes c++ code to the [Arduino IDE](https://www.arduino.cc/en/Main/Software#download). 
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/startscreen.png)
 
