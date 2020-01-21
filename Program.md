@@ -10,7 +10,7 @@ Generates an Arduino sketch with [setup](https://www.arduino.cc/reference/en/lan
 ## Usage
 Use a 'true/false' value to select whether you will use P1 modules in the program. Blocks placed under the 'setup' hook will complete their operations in the 'setup' phase of the Arduino program. Blocks placed under the 'loop' hook will run continuously during the 'loop' phase of the Arduino program. 
 
-**CAUTION**: Selecting 'true' for 'Use P1 Modules?' may cause your program to hang indefinitely (see **Notes** below).
+**CAUTION**: Do not select 'true' for 'Use P1 Modules?' if your program does not use any P1 modules (see **Notes** below).
 
 ----
 ## Notes
