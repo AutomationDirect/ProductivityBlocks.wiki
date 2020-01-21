@@ -13,5 +13,5 @@ Use the 'Slot' to select which P1 analog temperature module to retrieve input da
 ----
 ## Notes
 * This block will only work with P1 analog input modules.
-* Module initialization must be completed before using this block. See the 'P1 Program' and 'Initialize P1 Modules' blocks.
+* In order to use this block, your [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block must have 'Use P1 Modules' set to 'true'.
 * In order to read the temperature in the correct units, a P1 temperature module must be configured first. See 'P1 Module Config'.
