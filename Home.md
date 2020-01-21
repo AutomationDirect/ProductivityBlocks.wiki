@@ -42,7 +42,7 @@ There is a special bock called [Program](https://github.com/AutomationDirect/Pro
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
-After placing one of these blocks on the main canvas, the rest of the program can be created by snapping other blocks onto its connectors. Blocks that are not attached to them will not generate any text.
+After placing one of these blocks on the main canvas, the rest of the program can be created by snapping other blocks onto its connectors. Blocks that are not attached to it will not generate any text.
 
 Note that block programs must only have one of these special blocks in the main canvas, otherwise it will not be able to 'verify' or 'upload'. 
 
