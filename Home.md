@@ -23,7 +23,9 @@ Then click and drag the desired block into the main canvas:
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/placeblock.png)
 
 Blocks snap into place when dragged close enough to a connector with the right shape.
-To remove a block from your program, drag it over the tabs on the left of the screen and release.
+To [delete a block](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Deleting-Blocks) from the main canvas, drag it over the tabs on the left of the screen and release.
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Delete_Block.PNG)
 
 ----
 
