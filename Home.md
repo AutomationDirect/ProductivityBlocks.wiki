@@ -37,17 +37,7 @@ When the program is ready, use the 'Upload' button to push the program to a conn
 ----
 
 ## Block Programming Basics
-There are a few special blocks called [Program Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program-Tab) that represent an entire program:
-
-**Loop**
-
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/loopblock.png)
-
-**Program**
-
-![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/programblock.png)
-
-**P1 Program**
+There is a special bock called [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) that represent an entire Arduino Sketch program:
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
@@ -59,13 +49,13 @@ Note that block programs must only have one of these special blocks in the main 
 
 There are four different kinds of blocks:
 
-### 1. Program Blocks: 
-Contain the c++ program to be loaded onto an Arduino board (as described above).
+### 1. Program Block: 
+Contains the c++ program to be loaded onto an Arduino board (as described above).
 
- ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png) ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/programblock.png)
+ ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
 **CAUTION:** 
-If you are not using P1 modules, the [P1 Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1%20Program) block (above left) will not run. Use the [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block (above right) if you are not using P1 modules.
+If you are not using P1 modules, you must set the 'Use P1 Modules' to 'false'. Otherwise, the [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block will not run.
 
 ### 2. Command Blocks:
 Processes to be done in the program.
