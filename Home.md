@@ -38,7 +38,7 @@ When the program is ready, use the 'Upload' button to push the program to a conn
 ----
 
 ## Block Programming Basics
-There is a special bock called [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) that represent an entire Arduino Sketch program:
+There is a special bock called [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) that represent an entire Arduino Sketch:
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
