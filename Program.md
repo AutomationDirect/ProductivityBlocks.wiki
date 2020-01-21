@@ -15,4 +15,5 @@ Use a 'true/false' value to select whether you will use P1 modules in the progra
 ----
 ## Notes
 * If 'Use P1 Modules' is 'true', this block will attempt to run P1 module discovery. This process will hang indefinitely if there are no connected P1 modules, or if connected P1 modules have no power supplied to them. This is to ensure that P1 modules will be ready for your program if you intend to use them.
+* If you do not intend to use P1 modules, set 'Use P1 modules' to 'false'.
 * There may only be one [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block in the ProductivityBlocks canvas. If there is more than one of these blocks in a ProductivityBlocks program, the 'verify' and 'upload' will fail until the extra blocks are removed.
