@@ -12,4 +12,4 @@ Use this block to print the P1 modules discovered during P1 module initializatio
 
 ----
 ## Notes
-* Using this block in a program that does not initialize P1 modules will result in errors.
+* In order to use this block, your [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block must have 'Use P1 Modules' set to 'true'.
