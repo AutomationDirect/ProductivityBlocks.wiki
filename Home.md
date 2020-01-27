@@ -56,7 +56,7 @@ Contains the c++ program to be loaded onto an Arduino board (as described above)
  ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/p1_programblock.png)
 
 **CAUTION:** 
-If you are not using P1 modules, you must set the 'Use P1 Modules' to 'false'. Otherwise, the [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block will not run. If you are using P1 modules, ensure they have power, otherwise the program will not run.
+If you are not using P1 modules, you must set the 'Use P1 Modules' to 'false'. Otherwise the [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block will not run. If you are using P1 modules, ensure they have power, otherwise the program will not run.
 
 ### 2. Command Blocks:
 Processes to be done in the program.
