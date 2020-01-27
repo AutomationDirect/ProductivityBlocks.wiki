@@ -1,4 +1,4 @@
-* **P1AM-100:** An Arduino-based programmable controller that connects to [Productivity1000 modules](https://www.automationdirect.com/adc/shopping/catalog/programmable_controllers/productivity_series_controllers/productivity1000_(stackable_micro_plc)) ([see link](https://www.automationdirect.com/adc/shopping/catalog/programmable_controllers/open_source_controllers_(arduino-compatible)/productivityopen_(arduino-compatible)/controllers_-a-_shields/p1am-100)).
+* **P1AM-100:** An Arduino-based programmable controller that connects to Productivity1000 modules ([see link](https://www.automationdirect.com/adc/shopping/catalog/programmable_controllers/open_source_controllers_(arduino-compatible)/productivityopen_(arduino-compatible)/controllers_-a-_shields/p1am-100)).
 
 * **Productivity1000 Modules (P1 modules):** Industrial-grade I/O modules ([see link](https://www.automationdirect.com/adc/shopping/catalog/programmable_controllers/productivity_series_controllers/productivity1000_(stackable_micro_plc))).
 
