@@ -4,7 +4,7 @@
 
 -----
 ## Description
-Retrieve the value of an analog input pin.
+Retrieve the value of an analog analog pin.
 
 ----
 ## Usage
