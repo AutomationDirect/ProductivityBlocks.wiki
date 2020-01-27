@@ -24,4 +24,5 @@
 * [Deleting Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Deleting-Blocks)
 * [Block Comments](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Block-Comments)
 * [Tooltips](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Tooltips)
+* [Definitions](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Definitions)
 * [C++ Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Code%20Blocks)
