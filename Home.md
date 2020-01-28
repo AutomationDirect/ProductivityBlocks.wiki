@@ -26,9 +26,21 @@ To [delete a block](https://github.com/AutomationDirect/ProductivityBlocks/wiki/
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Delete_Block.PNG)
 
+## Load/Save Programs
+
+Use the 'Save' or 'Save As' buttons to save a block program. To load a block program, select 'Open' and choose the '.apb' file you would like to load.
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Open_File.PNG)
+
+## Example Programs
+
+If you installed ProductivityBlocks using an installers in the releases, you should have example programs under '.../Documents/Arduino/ProductivityBlocks/Examples'. 
+
+![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Example_Programs.PNG)
+
 ----
 
-## Loading a Program
+## Uploading a Program
 Once a block program has been created, click the 'Verify' button to check the generated c++ code:
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/verify.png)
