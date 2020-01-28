@@ -34,7 +34,9 @@ Use the 'Save' or 'Save As' buttons to save a block program. To load a block pro
 
 ## Example Programs
 
-If you installed ProductivityBlocks using an installers in the releases, you should have example programs under '.../Documents/Arduino/ProductivityBlocks/Examples'. 
+If you installed ProductivityBlocks using an installers in the releases, you should have example programs located in 
+
+`.../Documents/Arduino/ProductivityBlocks/Examples` 
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Example_Programs.PNG)
 
