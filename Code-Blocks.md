@@ -23,3 +23,4 @@ The 'C++ Declarations' block provides a way to place code blocks above the 'setu
 ----
 ## Notes
 * C++ Code Blocks are intended for users who can program with C++ code. Users without programming experience are encouraged to learn basic C++ programming before using them.
+* **Tip:** Because ProductivityBlocks only writes text to the active tab in the Arduino IDE, tabs may be used as an area to define functions and variables that can be used/called with Code Blocks.
