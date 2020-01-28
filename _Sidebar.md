@@ -20,6 +20,7 @@
 * [Getting Started](https://github.com/AutomationDirect/ProductivityBlocks/wiki/home)
 * [Make a Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/home#Making-a-Program)
 * [Load or Save Programs](https://github.com/AutomationDirect/ProductivityBlocks/wiki/home#Saving-and-Loading-Programs)
+* [Example Programs](https://github.com/AutomationDirect/ProductivityBlocks/wiki/home#Examples)
 * [Upload a Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/home#Uploading-a-Program)
 * [Cloning Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Cloning-Blocks)
 * [Deleting Blocks](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Deleting-Blocks)
