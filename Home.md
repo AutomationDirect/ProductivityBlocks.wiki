@@ -43,6 +43,8 @@ If you installed ProductivityBlocks using an installers in the [releases](https:
 ----
 
 ## Uploading a Program
+**Note:** Before uploading or verifying a block program, check the preferences in the Arduino IDE under 'File->Preferences'. If the option 'Save when verifying or uploading' is checked, the 'Verify' and 'Upload' buttons will overwrite your current Arduino Sketch.
+
 Once a block program has been created, click the 'Verify' button to check the generated c++ code:
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/verify.png)
