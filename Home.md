@@ -26,7 +26,7 @@ To [delete a block](https://github.com/AutomationDirect/ProductivityBlocks/wiki/
 
 ![](https://github.com/AutomationDirect/ProductivityBlocks/blob/master/images/Delete_Block.PNG)
 
-## Load or Save Programs
+## Saving and Loading Programs
 
 Use the 'Save' or 'Save As' buttons to save a block program. To load a block program, select 'Open' and choose the '.apb' file you would like to load.
 
