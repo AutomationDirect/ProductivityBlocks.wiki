@@ -2,7 +2,6 @@
 
 * [P1 HSC Module](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Module)
 * [Configure Channels](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Configure-Channels)
-* [Get Channel](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Get-Channel)
 * [Read Inputs](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Read-Inputs)
 * [P1 HSC Channel](https://github.com/AutomationDirect/ProductivityBlocks/wiki/P1-HSC-Channel)
 * [Read Position](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Read-Position)
