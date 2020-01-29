@@ -13,4 +13,3 @@ Used to initialize the channels of a physical [P1-02HSC module](https://www.auto
 ----
 ## Notes
 * This block must be used to give a physical P1-02HSC module its configuration before running it.
-* If the channels of a 'P1_HSC_Module' variable have already been configured using [Get Channel](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Get-Channel), then the first 'Configure Channels' may be used.
