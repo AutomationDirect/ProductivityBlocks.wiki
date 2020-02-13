@@ -23,6 +23,7 @@ The parameters to the right of each configuration block are each to be filled wi
 * In order to use these blocks, your [Program](https://github.com/AutomationDirect/ProductivityBlocks/wiki/Program) block must have 'Use P1 Modules' set to 'true'.
 * These Blocks should be used in the 'setup' portion of your program.
 * Module Configuration Blocks (pictured above) should be used once for each analog input module in your program.
+* The P1-08ADL-1, P1-08ADL-2, P1-04ADL-1 and P1-04ADL-2 are all configured with the 'P1-AD' block.
 
 ----
 ## Reference
