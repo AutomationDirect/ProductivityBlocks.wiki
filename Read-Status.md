@@ -8,7 +8,7 @@ Get a status byte from a P1 module.
 
 ----
 ## Usage
-Returns a character (byte) containing the 'Byte Number' of the status of a P1 module at 'slot'.
+Returns an integer (8-bit/byte) containing the 'Byte Number' of the status of a P1 module at 'slot'.
 
 ----
 ## Notes
