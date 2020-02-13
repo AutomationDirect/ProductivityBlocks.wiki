@@ -8,7 +8,7 @@
 
 -----
 ## Description
-Configure the channels of a P1 analog input module.
+Configure the settings of a P1 analog input module.
 
 ----
 ## Usage
